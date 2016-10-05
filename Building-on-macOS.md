@@ -1,8 +1,9 @@
-IDA 6.9 and 6.95 use Qt 5.6.0 with a few custom configure switches. On macOS, Qt needs to be built from source, configured like so:
+On macOS, Qt needs to be built from source, configured like so:
 
 ```
 ./configure -release -qtnamespace QT -qpa cocoa -platform macx-clang-32 -sdk macosx10.11 -shared -opensource -nomake examples -nomake tests -skip qtwebengine -confirm-license
 ```
+IDA 6.9 and 6.95 use Qt 5.6.0 with a few custom configure switches. 
 
 Afterwards, the plugin can be compiled using:
 ```
