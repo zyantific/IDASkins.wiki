@@ -7,6 +7,6 @@ IDA 6.9 and 6.95 use Qt 5.6.0.
 
 Afterwards, the plugin can be compiled using:
 ```
-export PATH=/Volumes/Storage/Qt/Mac/qt-5.6.1/qtbase/bin:$PATH
+export PATH=/Volumes/Storage/Qt/Mac/qt-5.6.0/qtbase/bin:$PATH
 ./build_binary_dist.py --ida-sdks-path /your/ida-sdk/path --platform unix --target-version 6.9 --idaq-path /Applications/IDA\ Pro.app/Contents/MacOS
 ```
